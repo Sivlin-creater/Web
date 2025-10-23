@@ -1,0 +1,518 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #fef0e8;
+  font-family: "Poppins", sans-serif;
+  color: #333;
+}
+.content {
+  margin-bottom: 40px;
+}
+
+/* =================== Header =================== */
+.header {
+  padding: 12px;
+  background: #fbdac7;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  font-weight: 600;
+}
+
+/* =================== Actions =================== */
+.actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin: 30px 0 20px 0;
+}
+.actions button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #fb4a36;
+  border: none;
+  padding: 12px 20px;
+  color: #fff;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border-radius: 5px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+.actions button:hover {
+  background-color: #fbdac7;
+  color: #fb4a36;
+}
+
+.actions select,
+.actions input {
+  padding: 12px;
+  font-size: 1rem;
+  border-radius: 6px;
+  border: 2px solid #f4a178;
+  cursor: pointer;
+  outline: none;
+}
+.actions select:focus,
+.actions input:focus {
+  border-color: #fb4a36;
+}
+.action-buttons {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: nowrap;
+}
+.action-btn {
+  font-size: 18px;
+  border: none;
+  background: none;
+  cursor: pointer;
+  padding: 8px;
+  border-radius: 50%;
+  transition: all 0.2s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#editbtn,
+#deletebtn {
+  width: 36px;
+  height: 36px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border: none;
+  margin: 0;
+  flex-shrink: 0;
+}
+
+#editbtn {
+  background: rgba(76, 175, 80, 0.12);
+  color: #2e7d32;
+}
+#editbtn:hover {
+  background: #4caf50;
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 2px 5px rgba(76, 175, 80, 0.3);
+}
+
+#deletebtn {
+  background: rgba(244, 67, 54, 0.1);
+  color: #c62828;
+}
+#deletebtn:hover {
+  background: #f44336;
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 2px 5px rgba(244, 67, 54, 0.3);
+}
+
+/* =================== Table =================== */
+table {
+  width: 100%;
+  border: 2px solid #fb4a36;
+  font-size: 16px;
+  text-align: center;
+  border-radius: 6px;
+  border-collapse: collapse;
+  overflow: hidden;
+}
+
+table th,
+table td {
+  padding: 8px 12px;
+  border: 1px solid #fce9e2;
+}
+
+table th {
+  background-color: #fb4a36;
+  font-weight: 600;
+  color: white;
+}
+
+table tr:nth-of-type(even) {
+  background: #fce9e2;
+}
+
+table tr:hover {
+  background: #fdd9c9;
+}
+
+/* =================== Rating Stars =================== */
+.rating-stars {
+  font-size: 1.6rem;
+  color: #f1c40f;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+.rating-stars .active {
+  color: #f1c40f; /* gold */
+  animation: shine 0.8s ease-in-out infinite alternate;
+}
+
+@keyframes shine {
+  0% {
+    text-shadow: 0 0 2px #f1c40f, 0 0 4px #f1c40f;
+  }
+  50% {
+    text-shadow: 0 0 6px #fff, 0 0 10px #f1c40f;
+  }
+  100% {
+    text-shadow: 0 0 2px #f1c40f, 0 0 4px #f1c40f;
+  }
+}
+
+/* =================== Modal =================== */
+.modal {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: -1;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.3s ease;
+}
+.modal.open {
+  z-index: 999;
+  opacity: 1;
+  visibility: visible;
+}
+.modal-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 997;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.3s ease;
+}
+.modal.open .modal-overlay {
+  opacity: 1;
+  visibility: visible;
+}
+
+.modal-container {
+  position: relative;
+  width: 50rem;
+  max-width: 90vw;
+  max-height: 90vh;
+  border-radius: 10px;
+  background: #fff;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+  display: flex;
+  flex-direction: column;
+  transform: scale(0.9);
+  transition: all 0.3s ease;
+  z-index: 998;
+  overflow: hidden;
+}
+.modal.open .modal-container {
+  transform: scale(1);
+}
+
+.modal-header,
+.modal-footer {
+  padding: 15px 25px;
+  background: #fef7f4;
+}
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #ffc9b3;
+}
+.modal-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  border-top: 1px solid #ffc9b3;
+}
+.modal-content {
+  padding: 18px 20px;
+  overflow-y: auto;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.modal-content::-webkit-scrollbar {
+  width: 8px;
+}
+.modal-content::-webkit-scrollbar-thumb {
+  background: rgba(251, 74, 54, 0.5);
+  border-radius: 5px;
+}
+
+.close-icon {
+  font-size: 28px;
+  color: #fb4a36;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.close-icon:hover {
+  color: #d83a28;
+  transform: scale(1.1);
+}
+
+/* ===================Input Form =================== */
+.input-group {
+  position: relative;
+}
+
+.input {
+  width: 100%;
+  border: 2px solid #f4a178;
+  border-radius: 8px;
+  padding: 16px;
+  font-size: 16px;
+  transition: border 0.3s ease, box-shadow 0.3s ease;
+  background: #fff;
+}
+.input:focus {
+  border-color: #fb4a36;
+  box-shadow: 0 0 0 3px rgba(251, 74, 54, 0.2);
+  outline: none;
+}
+.input:read-only {
+  background: #f9f9f9;
+  cursor: not-allowed;
+  color: #777;
+}
+
+.label {
+  position: absolute;
+  left: 15px;
+  top: 16px;
+  font-size: 16px;
+  color: #666;
+  font-weight: 500;
+  pointer-events: none;
+  transition: 0.2s ease all;
+}
+.input:focus ~ .label,
+.input:not(:placeholder-shown) ~ .label {
+  top: -8px;
+  left: 10px;
+  font-size: 14px;
+  color: #fb4a36;
+  font-weight: 600;
+  background: white;
+  padding: 0 5px;
+}
+
+/* =================== Buttons =================== */
+.button {
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: none;
+}
+
+.button.cancel {
+  background: #fbdac7;
+  color: #fb4a36;
+  border: 2px solid #fbdac7;
+}
+
+.button.cancel:hover {
+  background: #fb4a36;
+  color: white;
+  border-color: #fb4a36;
+}
+
+.button:not(.cancel) {
+  background: #fb4a36;
+  color: white;
+}
+
+.button:not(.cancel):hover {
+  background: #e03a26;
+}
+
+/* =================== Edit Review Modal =================== */
+#editReviewModal .modal-container {
+  width: 38rem;
+  max-width: 90%;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+#editReviewModal .modal-header {
+  background: linear-gradient(90deg, #fb7c5e, #fb4a36);
+  color: #fff;
+  font-size: 1.5rem;
+  font-weight: 600;
+  padding: 14px;
+  text-align: center;
+  border-bottom: none;
+  position: relative;
+}
+
+#editReviewModal .modal-header h2 {
+  margin: 0;
+}
+
+#editReviewModal .modal-header .close-icon {
+  position: absolute;
+  top: 12px;
+  right: 16px;
+  font-size: 28px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+#editReviewModal .modal-header .close-icon:hover {
+  color: #ffd1c1;
+  transform: scale(1.1);
+}
+
+#editReviewModal .modal-content {
+  padding: 20px 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+#editReviewModal .input-group {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 5px;
+}
+
+#editReviewModal .input-group .label {
+  position: static;
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 4px;
+}
+
+#editReviewModal .input-group .input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1.5px solid #f4a178;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+#editReviewModal .input-group .input:focus {
+  border-color: #fb4a36;
+  box-shadow: 0 0 0 2px rgba(251, 74, 54, 0.15);
+  outline: none;
+}
+
+#editReviewModal .input-group textarea.input {
+  min-height: 100px;
+  resize: vertical;
+}
+
+#editReviewModal .rating-display {
+  font-size: 1.8rem;
+  color: #f1c40f;
+  display: flex;
+  gap: 5px;
+}
+
+#editReviewModal .modal-footer {
+  padding: 18px 25px;
+  background: #fff;
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+#editReviewModal .modal-footer .button {
+  padding: 10px 22px;
+  font-size: 15px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+#editReviewModal .modal-footer .button.cancel {
+  background: #fbdac7;
+  color: #fb4a36;
+  border: 2px solid #fbdac7;
+}
+
+#editReviewModal .modal-footer .button.cancel:hover {
+  background: #fb4a36;
+  color: #fff;
+}
+
+#editReviewModal .modal-footer .button:not(.cancel) {
+  background: #fb4a36;
+  color: #fff;
+}
+
+#editReviewModal .modal-footer .button:not(.cancel):hover {
+  background: #fb7c5e;
+  color: #fff;
+  box-shadow: 0 4px 10px rgba(251, 74, 54, 0.3);
+}
+
+/* Responsive */
+@media (max-width: 975px) {
+  .modal-container {
+    width: 90%;
+  }
+
+  .actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
+
+@media (max-width: 767px) {
+  .modal-container {
+    width: 95%;
+  }
+
+  table {
+    font-size: 14px;
+  }
+
+  table th,
+  table td {
+    padding: 10px 8px;
+  }
+
+  .header {
+    flex-direction: column;
+    gap: 15px;
+    align-items: flex-start;
+  }
+
+  #addReviewModal .modal-container,
+  #editReviewModal .modal-container {
+    width: 95%;
+  }
+}
