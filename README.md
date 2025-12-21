@@ -14,53 +14,43 @@ This project provides basic restaurant website features such as:
 - Admin panel for managing menu, users, and orders
 - Secure authentication system
 - Database-driven content
+
 ---
 
-<table>
-   <tr>
-      <td><img src="screenshot/photo_2025-12-21_19-06-10.jpg" width="400"></td>
-      <td><img src="screenshot/photo_2025-12-21_19-06-11.jpg" width="400"></td>
-   </tr>
-   <tr>
-      <td><img src="screenshot/photo_2025-12-21_19-06-13.jpg" width="400"></td>
-      <td><img src="screenshot/photo_2025-12-21_19-05-12.jpg" width="400"></td>
-      <td><img src="screenshot/photo_2025-12-21_19-05-19.jpg" width="400"></td>
-      <td><img src="screenshot/photo_2025-12-21_19-05-25.jpg" width="400"></td>
-      <td><img src="screenshot/photo_2025-12-21_19-05-28.jpg" width="400"></td>
-      <td><img src="screenshot/photo_2025-12-21_19-05-31.jpg" width="400"></td>
-      <td><img src="screenshot/photo_2025-12-21_19-05-36.jpg" width="400"></td>
-      <td><img src="screenshot/photo_2025-12-21_19-05-39.jpg" width="400"></td>
-   </tr>    
-   <tr>
-      <td><img src="screenshot/photo_2025-12-21_19-05-41.jpg" width="400"></td>
-      <td><img src="screenshot/photo_2025-12-21_19-05-43.jpg" width="400"></td>
-      <td><img src="screenshot/photo_2025-12-21_19-05-48.jpg" width="400"></td>
-      <td><img src="screenshot/photo_2025-12-21_19-05-49.jpg" width="400"></td>
-      <td><img src="screenshot/photo_2025-12-21_19-05-51.jpg" width="400"></td>
-      <td><img src="screenshot/photo_2025-12-21_19-05-52.jpg" width="400"></td>
-      <td><img src="screenshot/photo_2025-12-21_19-06-02.jpg" width="400"></td>
-      <td><img src="screenshot/photo_2025-12-21_19-06-04.jpg" width="400"></td>
-   </tr>
-   <tr>
-      <td><img src="screenshot/photo_2025-12-21_19-06-15.jpg" width="400"></td>
-      <td><img src="screenshot/photo_2025-12-21_19-06-19.jpg" width="400"></td>
-      <td><img src="screenshot/photo_2025-12-21_19-06-24.jpg" width="400"></td>
-      <td><img src="screenshot/photo_2025-12-21_19-06-26.jpg" width="400"></td>
-      <td><img src="screenshot/photo_2025-12-21_19-05-04.jpg" width="400"></td>
-   </tr>
-   <tr>
-      <td><img src="screenshot/photo_2025-12-21_19-06-27.jpg" width="400"></td>
-      <td><img src="screenshot/photo_2025-12-21_19-06-29.jpg" width="400"></td>
-      <td><img src="screenshot/photo_2025-12-21_19-06-30.jpg" width="400"></td>
-      <td><img src="screenshot/photo_2025-12-21_19-05-54.jpg" width="400"></td>
-      <td><img src="screenshot/photo_2025-12-21_19-05-57.jpg" width="400"></td>
-      <td><img src="screenshot/photo_2025-12-21_19-05-59.jpg" width="400"></td>
-      <td><img src="screenshot/photo_2025-12-21_19-04-36.jpg" width="400"></td>
-      <td><img src="screenshot/photo_2025-12-21_19-04-33.jpg" width="400"></td>
-      <td><img src="screenshot/photo_2025-12-21_19-04-59.jpg" width="400"></td>
-      <td><img src="screenshot/photo_2025-12-21_19-05-02.jpg" width="400"></td>
-   </tr>
-</table>
+### 📱 User Interface
+| Signin Screen | Signup Screen |
+|---------------|---------------|
+| ![Login](screenshot/photo_2025-12-21_19-06-10.jpg) | ![Dashboard](screenshot/photo_2025-12-21_19-06-11.jpg) |
+
+| Home | Dashboard |
+|------|-----------|
+| ![Feature 1](screenshot/photo_2025-12-21_19-06-13.jpg) | ![Feature 2](screenshot/photo_2025-12-21_19-05-12.jpg) |
+| ![Feature 1](screenshot/photo_2025-12-21_19-05-19.jpg) | ![Feature 2](screenshot/photo_2025-12-21_19-05-25.jpg) |
+| ![Feature 1](screenshot/photo_2025-12-21_19-05-28.jpg) | ![Feature 2](screenshot/photo_2025-12-21_19-05-31.jpg) |
+| ![Feature 1](screenshot/photo_2025-12-21_19-05-36.jpg) | ![Feature 2](screenshot/photo_2025-12-21_19-05-39.jpg) |
+
+| Menu | Page |
+|------|------|
+| ![Feature 1](screenshot/photo_2025-12-21_19-05-41.jpg) | ![Feature 2](screenshot/photo_2025-12-21_19-05-43.jpg) |
+| ![Feature 1](screenshot/photo_2025-12-21_19-05-48.jpg) | ![Feature 2](screenshot/photo_2025-12-21_19-05-49.jpg) |
+| ![Feature 1](screenshot/photo_2025-12-21_19-05-51.jpg) | ![Feature 2](screenshot/photo_2025-12-21_19-05-52.jpg) |
+| ![Feature 1](screenshot/photo_2025-12-21_19-06-02.jpg) | ![Feature 2](screenshot/photo_2025-12-21_19-06-04.jpg) |
+
+### 📱 User 
+| Order | Profile |
+|-------|---------|
+| ![Feature 1](screenshot/photo_2025-12-21_19-06-15.jpg) | ![Feature 2](screenshot/photo_2025-12-21_19-06-19.jpg) |
+| ![Feature 1](screenshot/photo_2025-12-21_19-06-24.jpg) | ![Feature 2](screenshot/photo_2025-12-21_19-06-26.jpg) |
+| ![Feature 1](screenshot/photo_2025-12-21_19-05-04.jpg) | 
+
+### Admin Dashboard
+| Admin | Page |
+|-------|------|
+| ![Feature 1](screenshot/photo_2025-12-21_19-06-27.jpg) | ![Feature 2](screenshot/photo_2025-12-21_19-06-29.jpg) |
+| ![Feature 1](screenshot/photo_2025-12-21_19-06-30.jpg) | ![Feature 2](screenshot/photo_2025-12-21_19-05-54.jpg) |
+| ![Feature 1](screenshot/photo_2025-12-21_19-05-57.jpg) | ![Feature 2](screenshot/photo_2025-12-21_19-05-59.jpg) |
+| ![Feature 1](screenshot/photo_2025-12-21_19-04-36.jpg) | ![Feature 2](screenshot/photo_2025-12-21_19-04-33.jpg) |
+| ![Feature 1](screenshot/photo_2025-12-21_19-04-59.jpg) | ![Feature 2](screenshot/photo_2025-12-21_19-05-02.jpg) |
 
 ---
 
