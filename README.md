@@ -46,14 +46,19 @@ This project provides basic restaurant website features such as:
       <td><img src="screenshot/photo_2025-12-21_19-06-19.jpg" width="400"></td>
       <td><img src="screenshot/photo_2025-12-21_19-06-24.jpg" width="400"></td>
       <td><img src="screenshot/photo_2025-12-21_19-06-26.jpg" width="400"></td>
+      <td><img src="screenshot/photo_2025-12-21_19-05-04.jpg" width="400"></td>
    </tr>
    <tr>
-      <td><img src="screenshot/photo_2025-12-21_19-05-04.jpg" width="400"></td>
-      <td><img src="screenshot/photo_2025-12-21_19-05-07.jpg" width="400"></td>
-      <td><img src="screenshot/photo_2025-12-21_19-05-07.jpg" width="400"></td>
-      <td><img src="screenshot/photo_2025-12-21_19-05-07.jpg" width="400"></td>
-      <td><img src="screenshot/photo_2025-12-21_19-05-07.jpg" width="400"></td>
-      <td><img src="screenshot/photo_2025-12-21_19-05-07.jpg" width="400"></td>
+      <td><img src="screenshot/photo_2025-12-21_19-06-27.jpg" width="400"></td>
+      <td><img src="screenshot/photo_2025-12-21_19-06-29.jpg" width="400"></td>
+      <td><img src="screenshot/photo_2025-12-21_19-06-30.jpg" width="400"></td>
+      <td><img src="screenshot/photo_2025-12-21_19-05-54.jpg" width="400"></td>
+      <td><img src="screenshot/photo_2025-12-21_19-05-57.jpg" width="400"></td>
+      <td><img src="screenshot/photo_2025-12-21_19-05-59.jpg" width="400"></td>
+      <td><img src="screenshot/photo_2025-12-21_19-04-36.jpg" width="400"></td>
+      <td><img src="screenshot/photo_2025-12-21_19-04-33.jpg" width="400"></td>
+      <td><img src="screenshot/photo_2025-12-21_19-04-59.jpg" width="400"></td>
+      <td><img src="screenshot/photo_2025-12-21_19-05-02.jpg" width="400"></td>
    </tr>
 </table>
 
