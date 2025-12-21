@@ -41,7 +41,7 @@ This project provides basic restaurant website features such as:
 |-------|---------|
 | ![Feature 1](screenshot/photo_2025-12-21_19-06-15.jpg) | ![Feature 2](screenshot/photo_2025-12-21_19-06-19.jpg) |
 | ![Feature 1](screenshot/photo_2025-12-21_19-06-24.jpg) | ![Feature 2](screenshot/photo_2025-12-21_19-06-26.jpg) |
-| ![Feature 1](screenshot/photo_2025-12-21_19-05-04.jpg) | 
+| ![Feature 1](screenshot/photo_2025-12-21_19-05-05.jpg) |
 
 ### Admin Dashboard
 | Admin | Page |
