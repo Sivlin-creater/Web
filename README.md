@@ -14,6 +14,13 @@ This project provides basic restaurant website features such as:
 - Admin panel for managing menu, users, and orders
 - Secure authentication system
 - Database-driven content
+---
+
+<table>
+   <tr>
+      <td><img src="screenshot/photo_2025-21_19-05-07.jpg" width="200"></td>
+   </tr>
+</table>
 
 ---
 
