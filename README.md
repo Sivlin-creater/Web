@@ -18,7 +18,42 @@ This project provides basic restaurant website features such as:
 
 <table>
    <tr>
-      <td><img src="screenshot/photo_2025-21_19-05-07.jpg" width="200"></td>
+      <td><img src="screenshot/photo_2025-12-21_19-06-10.jpg" width="400"></td>
+      <td><img src="screenshot/photo_2025-12-21_19-06-11.jpg" width="400"></td>
+   </tr>
+   <tr>
+      <td><img src="screenshot/photo_2025-12-21_19-06-13.jpg" width="400"></td>
+      <td><img src="screenshot/photo_2025-12-21_19-05-12.jpg" width="400"></td>
+      <td><img src="screenshot/photo_2025-12-21_19-05-19.jpg" width="400"></td>
+      <td><img src="screenshot/photo_2025-12-21_19-05-25.jpg" width="400"></td>
+      <td><img src="screenshot/photo_2025-12-21_19-05-28.jpg" width="400"></td>
+      <td><img src="screenshot/photo_2025-12-21_19-05-31.jpg" width="400"></td>
+      <td><img src="screenshot/photo_2025-12-21_19-05-36.jpg" width="400"></td>
+      <td><img src="screenshot/photo_2025-12-21_19-05-39.jpg" width="400"></td>
+   </tr>    
+   <tr>
+      <td><img src="screenshot/photo_2025-12-21_19-05-41.jpg" width="400"></td>
+      <td><img src="screenshot/photo_2025-12-21_19-05-43.jpg" width="400"></td>
+      <td><img src="screenshot/photo_2025-12-21_19-05-48.jpg" width="400"></td>
+      <td><img src="screenshot/photo_2025-12-21_19-05-49.jpg" width="400"></td>
+      <td><img src="screenshot/photo_2025-12-21_19-05-51.jpg" width="400"></td>
+      <td><img src="screenshot/photo_2025-12-21_19-05-52.jpg" width="400"></td>
+      <td><img src="screenshot/photo_2025-12-21_19-06-02.jpg" width="400"></td>
+      <td><img src="screenshot/photo_2025-12-21_19-06-04.jpg" width="400"></td>
+   </tr>
+   <tr>
+      <td><img src="screenshot/photo_2025-12-21_19-06-15.jpg" width="400"></td>
+      <td><img src="screenshot/photo_2025-12-21_19-06-19.jpg" width="400"></td>
+      <td><img src="screenshot/photo_2025-12-21_19-06-24.jpg" width="400"></td>
+      <td><img src="screenshot/photo_2025-12-21_19-06-26.jpg" width="400"></td>
+   </tr>
+   <tr>
+      <td><img src="screenshot/photo_2025-12-21_19-05-04.jpg" width="400"></td>
+      <td><img src="screenshot/photo_2025-12-21_19-05-07.jpg" width="400"></td>
+      <td><img src="screenshot/photo_2025-12-21_19-05-07.jpg" width="400"></td>
+      <td><img src="screenshot/photo_2025-12-21_19-05-07.jpg" width="400"></td>
+      <td><img src="screenshot/photo_2025-12-21_19-05-07.jpg" width="400"></td>
+      <td><img src="screenshot/photo_2025-12-21_19-05-07.jpg" width="400"></td>
    </tr>
 </table>
 
